@@ -1,7 +1,7 @@
 <h1 align="center">Awqat · أوقات</h1>
 
 <p align="center">
-  <img src="docs/banner.png" alt="Awqat: the bar widget, the panel, and the desktop widget, all counting down 56 minutes to Isha, next to the Arabic title أوقات" />
+  <img src="docs/banner.png" alt="Awqat: the bar widget, the panel, and the desktop widget, all counting down to tomorrow's Fajr, next to the Arabic title أوقات" />
 </p>
 
 Prayer times for [Noctalia](https://noctalia.dev): a bar widget with a live
@@ -19,7 +19,7 @@ automatically.
 
 | Panel | Desktop widget |
 | --- | --- |
-| <img src="docs/panel.png" alt="The panel under the bar: today's prayer times, the time until Isha, the Hijri date, and the Umm Al-Qura method" width="420" /> | <img src="docs/desktop.png" alt="Desktop widget with the time until Isha and today's times" width="300" /> |
+| <img src="docs/panel.png" alt="The panel under the bar: the prayer times with Fajr next, the time until it, the Hijri date, and the Umm Al-Qura method" width="420" /> | <img src="docs/desktop.png" alt="Desktop widget with the time until Fajr and the day's times" width="300" /> |
 
 See [awqat/README.md](awqat/README.md) for entries, settings, and IPC.
 
