@@ -115,3 +115,27 @@ options = [
 [[service]]
 id    = "core"
 entry = "service.luau"
+
+[[widget]]
+id    = "bar"
+entry = "widget.luau"
+
+  [[widget.setting]]
+  key             = "show_name"
+  type            = "bool"
+  label_key       = "settings.show_name.label"
+  description_key = "settings.show_name.description"
+  default         = true
+
+  [[widget.setting]]
+  key             = "show_seconds"
+  type            = "bool"
+  label_key       = "settings.show_seconds.label"
+  description_key = "settings.show_seconds.description"
+  default         = true
+
+  [[widget.setting]]
+  key       = "glyph"
+  type      = "glyph"
+  label_key = "settings.glyph.label"
+  default   = "building-mosque"
