@@ -89,7 +89,7 @@ local function render()
 			})
 		)
 	end
-	panel.render(ui.column({ flexGrow = 1, gap = 10 }, children))
+	panel.render(ui.column({ flexGrow = 1, gap = 8 }, children))
 end
 
 noctalia.state.watch(common.STATE_KEY, function(value)

@@ -63,7 +63,9 @@ function M.timesList(data, day, compact: boolean)
 				align = "center",
 				justify = "space_between",
 				paddingH = 12,
-				paddingV = if compact then 5 else 6,
+				-- A fixed row height keeps the list the same size in every language;
+				-- Arabic glyphs are taller and would otherwise overflow the panel.
+				height = if compact then 30 else 36,
 				fill = if isNext then "primary/0.14" else nil,
 				radius = 10,
 			}, {
