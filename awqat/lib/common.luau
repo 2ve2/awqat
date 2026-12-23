@@ -46,14 +46,19 @@ function M.nextPrayer(data, now: number)
 	return nil, nil
 end
 
--- The snapshot's entry for today's date, or its first day as a fallback.
+-- The day to list: today, or tomorrow once today's Isha has passed, so the
+-- list always holds the next prayer. Falls back to the snapshot's first day.
 function M.today(data)
 	if type(data) ~= "table" or type(data.days) ~= "table" then
 		return nil
 	end
 	local date = os.date("%Y-%m-%d")
-	for _, day in ipairs(data.days) do
+	for index, day in ipairs(data.days) do
 		if day.date == date then
+			local tomorrow = data.days[index + 1]
+			if tomorrow and day.times.isha <= os.time() then
+				return tomorrow
+			end
 			return day
 		end
 	end

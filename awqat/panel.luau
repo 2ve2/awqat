@@ -43,7 +43,7 @@ local function details(day)
 	if hijri ~= "" then
 		table.insert(dateParts, hijri)
 	end
-	table.insert(dateParts, os.date("%Y-%m-%d"))
+	table.insert(dateParts, day.date)
 	table.insert(
 		lines,
 		view.line(22, {

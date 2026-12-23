@@ -4,7 +4,7 @@
 [[plugin]]
 id           = "2ve2/awqat"
 name         = "Awqat"
-version      = "1.0.3"
+version      = "1.1.0"
 author       = "2ve2"
 license      = "MIT"
 icon         = "building-mosque"

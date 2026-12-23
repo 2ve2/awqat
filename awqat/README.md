@@ -24,7 +24,8 @@ other setup.
   countdown and, optionally, today's times and the Hijri date.
 - **Panel:** today's Fajr, Sunrise, Dhuhr (Jumu'ah on Fridays), Asr, Maghrib,
   and Isha, with the countdown, the Hijri date, the location, and the method
-  in use.
+  in use. After Isha it lists tomorrow's times, so the next prayer is always
+  in the list.
 
 Toggle the panel directly:
 
