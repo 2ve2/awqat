@@ -139,3 +139,12 @@ entry = "widget.luau"
   type      = "glyph"
   label_key = "settings.glyph.label"
   default   = "building-mosque"
+
+[[panel]]
+id              = "panel"
+entry           = "panel.luau"
+width           = 340
+height          = 520
+placement       = "attached"
+position        = "auto"
+open_near_click = true
