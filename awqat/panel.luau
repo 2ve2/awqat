@@ -9,7 +9,7 @@ local data = noctalia.state.get(common.STATE_KEY)
 local isOpen = false
 
 local function header()
-	return ui.row({ key = "header", align = "center", justify = "space_between" }, {
+	return ui.row({ key = "header", align = "center", justify = "space_between", height = 32 }, {
 		ui.row({ align = "center", gap = 8 }, {
 			ui.glyph({ name = "building-mosque", size = 18, color = "primary" }),
 			ui.label({ text = noctalia.tr("panel.title"), fontSize = 15, fontWeight = "bold", color = "on_surface" }),
@@ -46,7 +46,7 @@ local function details(day)
 	table.insert(dateParts, os.date("%Y-%m-%d"))
 	table.insert(
 		lines,
-		ui.label({
+		view.line(22, {
 			text = table.concat(dateParts, " · "),
 			fontSize = 12,
 			color = "on_surface_variant",
@@ -56,10 +56,15 @@ local function details(day)
 	if type(data.location) == "string" and data.location ~= "" then
 		table.insert(
 			lines,
-			ui.label({ text = data.location, fontSize = 12, color = "on_surface_variant", textAlign = "center" })
+			view.line(22, {
+				text = data.location,
+				fontSize = 12,
+				color = "on_surface_variant",
+				textAlign = "center",
+			})
 		)
 	end
-	return ui.column({ key = "details", gap = 2, align = "center" }, lines)
+	return ui.column({ key = "details", align = "center" }, lines)
 end
 
 local function render()
@@ -76,11 +81,10 @@ local function render()
 	if day then
 		table.insert(children, view.timesList(data, day, false))
 	end
-	table.insert(children, ui.spacer({ flexGrow = 1 }))
 	if data and data.method ~= nil then
 		table.insert(
 			children,
-			ui.label({
+			view.line(20, {
 				key = "method",
 				text = noctalia.tr("panel.method", { method = common.methodLabel(data.method) }),
 				fontSize = 11,

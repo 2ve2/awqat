@@ -37,6 +37,14 @@ Run inside `nix develop` (direnv loads it):
 - Use only palette roles that exist in both v5.0.1 and current Noctalia:
   `primary`, `on_surface`, `on_surface_variant`, `surface`, `error`, `hover`
   (with `/alpha` suffixes). `surface_variant` and `outline` were renamed later.
+- Panel height is fixed in the manifest and cannot change per language. Arabic
+  lines are taller than English, and `ui.label` ignores `height`, so every
+  panel line goes through `view.line(height, props)` (a fixed-height box) and
+  rows set `height`. Size those boxes for Arabic, then check the panel in both
+  languages (`[shell] lang = "ar"` in Noctalia's state `settings.toml`).
+- When toggling plugins for tests, wait a few seconds after
+  `noctalia msg config-reload` before `plugins disable`: disabling a plugin
+  whose widget is on the bar during a reload crashed Noctalia v5.0.1.
 - Script callbacks have a CPU budget. Fetch one month per request, never a
   whole year, and keep cache files per month.
 - Arm the retry delay before each request so a failing callback cannot loop.

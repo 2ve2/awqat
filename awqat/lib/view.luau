@@ -5,6 +5,12 @@ local common = require("./common.luau")
 
 local M = {}
 
+-- Wraps a label in a fixed-height box. Labels size to their text and ignore
+-- `height`, and Arabic lines are taller, so fixed boxes keep layouts identical.
+function M.line(height: number, props)
+	return ui.column({ height = height, justify = "center", align = "center" }, { ui.label(props) })
+end
+
 -- The countdown block: "Next: Asr", the time left, and the adhan time.
 function M.hero(data, withSeconds: boolean, size: number)
 	local problem = common.problem(data)
@@ -26,19 +32,21 @@ function M.hero(data, withSeconds: boolean, size: number)
 		})
 	end
 
-	return ui.column({ key = "hero", align = "center", gap = 2, paddingV = 6 }, {
-		ui.label({
+	-- Fixed line heights keep the block the same size in every script. They match
+	-- the Arabic font, whose line metrics are the tallest of the shipped languages.
+	return ui.column({ key = "hero", align = "center", paddingV = 2 }, {
+		M.line(26, {
 			text = noctalia.tr("panel.next", { name = common.name(nextPrayer.id, nextPrayer.friday) }),
 			fontSize = 13,
 			color = "on_surface_variant",
 		}),
-		ui.label({
+		M.line(math.floor(size * 2.25), {
 			text = common.formatCountdown(remaining, withSeconds),
 			fontSize = size,
 			fontWeight = "bold",
 			color = "primary",
 		}),
-		ui.label({
+		M.line(24, {
 			text = noctalia.tr("panel.at", { time = common.formatClock(nextPrayer.clock) }),
 			fontSize = 12,
 			color = "on_surface_variant",
@@ -65,7 +73,7 @@ function M.timesList(data, day, compact: boolean)
 				paddingH = 12,
 				-- A fixed row height keeps the list the same size in every language;
 				-- Arabic glyphs are taller and would otherwise overflow the panel.
-				height = if compact then 30 else 36,
+				height = if compact then 30 else 34,
 				fill = if isNext then "primary/0.14" else nil,
 				radius = 10,
 			}, {
