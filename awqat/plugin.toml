@@ -148,3 +148,21 @@ height          = 520
 placement       = "attached"
 position        = "auto"
 open_near_click = true
+
+[[desktop_widget]]
+id    = "desktop"
+entry = "desktop.luau"
+
+  [[desktop_widget.setting]]
+  key             = "show_list"
+  type            = "bool"
+  label_key       = "settings.show_list.label"
+  description_key = "settings.show_list.description"
+  default         = true
+
+  [[desktop_widget.setting]]
+  key             = "show_seconds"
+  type            = "bool"
+  label_key       = "settings.show_seconds.label"
+  description_key = "settings.show_seconds.description"
+  default         = true
