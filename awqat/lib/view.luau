@@ -63,7 +63,7 @@ function M.timesList(data, day, compact: boolean)
 				align = "center",
 				justify = "space_between",
 				paddingH = 12,
-				paddingV = if compact then 5 else 8,
+				paddingV = if compact then 5 else 6,
 				fill = if isNext then "primary/0.14" else nil,
 				radius = 10,
 			}, {

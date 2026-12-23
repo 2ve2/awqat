@@ -1,6 +1,6 @@
 id           = "2ve2/awqat"
 name         = "Awqat"
-version      = "1.0.0"
+version      = "1.0.1"
 plugin_api   = 26
 author       = "2ve2"
 license      = "MIT"
@@ -144,7 +144,7 @@ entry = "widget.luau"
 id              = "panel"
 entry           = "panel.luau"
 width           = 340
-height          = 520
+height          = 580
 placement       = "attached"
 position        = "auto"
 open_near_click = true
