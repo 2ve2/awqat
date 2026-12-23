@@ -1,0 +1,15 @@
+# Index of the plugins in this source repository, read by Noctalia's plugin store.
+# Keep it in sync with awqat/plugin.toml (`just check` compares them).
+
+[[plugin]]
+id           = "2ve2/awqat"
+name         = "Awqat"
+version      = "1.0.0"
+author       = "2ve2"
+license      = "MIT"
+icon         = "building-mosque"
+description  = "Prayer times for your location with a live countdown and reminders. The calculation method follows your location automatically."
+deprecated   = false
+plugin_api   = 26
+tags         = ["bar", "desktop", "panel", "service", "time", "countdown", "utility"]
+dependencies = []
