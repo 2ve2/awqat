@@ -19,7 +19,7 @@ automatically.
 
 | Panel | Desktop widget |
 | --- | --- |
-| <img src="docs/panel.png" alt="The panel under the bar: the prayer times with Fajr next, the time until it, the Hijri date, and the Umm Al-Qura method" width="420" /> | <img src="docs/desktop.png" alt="Desktop widget with the time until Fajr and the day's times" width="300" /> |
+| <img src="docs/panel.png" alt="The panel: the prayer times with Fajr next, the time until it, the Hijri date, and the Umm Al-Qura method" width="420" /> | <img src="docs/desktop.png" alt="Desktop widget with the time until Fajr and the day's times" width="300" /> |
 
 See [awqat/README.md](awqat/README.md) for entries, settings, and IPC.
 
