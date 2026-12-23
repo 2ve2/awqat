@@ -4,11 +4,11 @@
 [[plugin]]
 id           = "2ve2/awqat"
 name         = "Awqat"
-version      = "1.1.0"
+version      = "1.1.1"
 author       = "2ve2"
 license      = "MIT"
 icon         = "building-mosque"
-description  = "Prayer times for your location with a live countdown and reminders. The calculation method follows your location automatically."
+description  = "Prayer times with a live countdown and reminders. The calculation method follows your location."
 deprecated   = false
 plugin_api   = 26
 tags         = ["bar", "desktop", "panel", "service", "time", "countdown", "utility"]
